@@ -1,1 +1,2 @@
-# llm-free-text-to-isadg
+# Experimental Setting - Free-Text Archival Descriptions to ISAD(G) 
+This repository includes the prompt and the archival description (in Greek) used for the experimental evaluation of the paper **"Mapping Free-Text Archival Descriptions to ISAD(G): A Comparative Evaluation of Large Language Models"** (2026). The experiment evaluates how 11 publicly available Large Language Models (LLMs) transform an unstructured, Greek-language free-text archival description of the Septinsular Republic fonds (1800–1807) into structured, multilevel ISAD(G)-compliant descriptive records.
